@@ -4,6 +4,11 @@ A small React web component that computes the monthly EMI and total interest for
 
 Built as the Stage 2 sample task for the Backend Developer application at Credit Samadhaan.
 
+## Live demo
+
+https://rahul-verma28.github.io/emi-calculator/
+
+
 ## What it does
 
 - Inputs: loan amount (₹), annual interest rate (%), tenure (months)
